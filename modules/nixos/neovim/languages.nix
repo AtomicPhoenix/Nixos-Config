@@ -18,5 +18,5 @@ in {
   html.enable = true;
   css = enableLanguage;
   typescript = enableLanguage;
-  markdown = enableLanguage // {extensions.render-markdown-nvim.enable = true;};
+  markdown = enableLanguage // {extensions.markview-nvim.enable = true;};
 }
