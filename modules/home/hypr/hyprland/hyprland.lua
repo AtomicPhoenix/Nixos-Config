@@ -1,9 +1,6 @@
 local mainMod = "SUPER"
 
-----------------
--- MONITORS
-----------------
-
+-- Monitors
 hl.monitor({
     output = "eDP-1",
     mode = "2880x1800@120.0Hz",

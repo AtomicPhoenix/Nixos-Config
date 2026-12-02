@@ -12,14 +12,6 @@
 
     # Generate Lua Config
     configType = "lua";
-
     extraConfig = builtins.readFile ./hyprland.lua;
-    # # Load existing Lua configuration
-    # extraLuaFiles = {
-    #   "user-config" = {
-    #     content = ./hyprland.lua;
-    #     autoLoad = true;
-    #   };
-    # };
   };
 }
