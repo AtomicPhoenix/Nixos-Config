@@ -17,8 +17,8 @@
           languages = import ./languages.nix;
           options = import ./options.nix;
 
-          viAlias = true;
-          vimAlias = true;
+          viAlias = false;
+          vimAlias = false;
 
           globals.mapleader = " ";
           globals.maplocalleader = " ";
