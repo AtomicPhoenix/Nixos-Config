@@ -47,8 +47,6 @@
     };
   };
 
-  nixpkgs.overlays = [inputs.nix-matlab.overlay];
-
   environment.systemPackages = let
     get-kbd-connected = pkgs.writeShellApplication {
       name = "get-kbd-connected";
@@ -75,8 +73,6 @@
       duo-manage-monitors
       post_rebuild
       wireshark
-
-      matlab
     ];
 
   users.users.ai = {
@@ -118,7 +114,7 @@
       waybar.settings.mainBar.network.interface = "wlo1";
     };
 
-    wayland.windowManager.hyprland.settings.exec-once = ["duo-manage-monitors"];
+    wayland.windowManager.hyprland.settings.exec_cmd = ["duo-manage-monitors"];
   };
 
   # NixOS release to use (See man configuration.nix or https://nixos.org/nixos/options.html)
